@@ -1,0 +1,15 @@
+h1 {
+    color: navy;
+}
+
+p:nth-of-type(1) {
+    color: darkgreen;
+}
+
+p:nth-of-type(2) {
+    color: darkred;
+}
+
+p:nth-of-type(3) {
+    color: darkmagenta;
+}
